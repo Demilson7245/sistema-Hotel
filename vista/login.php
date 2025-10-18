@@ -11,7 +11,7 @@
     <!-- Formulario de acceso -->
     <div class="login-form">
       <h1>Bienvenido</h1>
-      <p>Fábrica de cerámica "LA GRAMPA"</p>
+      <p>Resiencial  "GUZMAN"</p>
       <form action="" method="post">
         <div class="form-group">
           <input name="usuario" class="form-control" placeholder="Usuario" required>
@@ -28,7 +28,7 @@
     </div>
     <!-- Imagen de cerámica -->
     <div class="login-image">
-      <div class="login-image-text">La mejor calidad en cerámica</div>
+      <div class="login-image-text">***Tres Estrella***</div>
     </div>
   </div>
 </body>

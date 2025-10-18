@@ -26,8 +26,7 @@
             <label for="">Rol</label>
             <select name="perfil" id="perfil" class="form-control">
                 <option value="Administrador">Administrador</option>
-                <option value="Encargado de Almacen">Encargado del Almacen</option>
-                <option value="Personal de Venta">Personal de Venta</option>
+                <option value="Personal de Recepcion">Personal de Recepcion</option>
               </select>
         </div>
 

@@ -10,50 +10,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="assest/dist/css/inicio.css">
-    <title>Bienvenido Administrador</title>
-
 </head>
+
 <body>
     <div class="header">
-        <h1>Cerámica La Grampa</h1>
-        <p>Bienvenido Administrador</p>
+        <h1>Residencial Guzman</h1>
+        <p>Bienvenido <?php echo $_SESSION['login']; ?></p>
     </div>
+    <!-- Main content -->
     <div class="content">
         <h2>Funciones disponibles como Administrador</h2>
         <ul>
             <li>
-                <h3>Gestionar Usuarios</h3>
+                <h3>Gestionar Residentes</h3>
                 <div class="description">
                     <p>Como administrador, puedes:</p>
                     <ul>
-                        <li>Crear nuevos usuarios y asignarles roles específicos (ejemplo: vendedores, almacenistas).</li>
-                        <li>Modificar o eliminar cuentas de usuarios.</li>
-                        <li>Revisar las actividades de los usuarios.</li>
-                        <li>Delegar responsabilidades a otros administradores o encargados específicos.</li>
+                        <li>Agregar nuevos residentes y asignarles unidades.</li>
+                        <li>Modificar o eliminar información de residentes.</li>
+                        <li>Revisar el historial de pagos o incidencias de cada residente.</li>
+                        <li>Delegar responsabilidades a encargados de áreas específicas.</li>
                     </ul>
                 </div>
             </li>
             <li>
-                <h3>Gestionar Ventas</h3>
+                <h3>Gestionar Pagos</h3>
                 <div class="description">
                     <p>Como administrador, puedes:</p>
                     <ul>
-                        <li>Revisar el historial completo de ventas realizadas.</li>
-                        <li>Emitir reportes de ventas diarias, semanales o mensuales.</li>
-                        <li>Controlar descuentos y promociones aplicadas a los productos.</li>
-                        <li>Designar a otros usuarios para que se encarguen de realizar ventas.</li>
+                        <li>Registrar y revisar pagos realizados por los residentes.</li>
+                        <li>Emitir reportes de pagos diarios, semanales o mensuales.</li>
+                        <li>Controlar descuentos, cuotas especiales o sanciones.</li>
+                        <li>Designar a personal para la gestión de cobros y pagos.</li>
                     </ul>
                 </div>
             </li>
             <li>
-                <h3>Gestionar Inventario</h3>
+                <h3>Gestionar Inventario y Servicios</h3>
                 <div class="description">
                     <p>Como administrador, puedes:</p>
                     <ul>
-                        <li>Registrar nuevos productos o materiales disponibles en inventario.</li>
-                        <li>Actualizar cantidades disponibles de cada producto.</li>
-                        <li>Eliminar productos que ya no se manejan.</li>
-                        <li>Asignar a personal específico para supervisar el inventario.</li>
+                        <li>Registrar materiales, servicios y suministros del residencial.</li>
+                        <li>Actualizar disponibilidad de recursos o espacios comunes.</li>
+                        <li>Eliminar recursos que ya no se utilizan.</li>
+                        <li>Asignar a personal específico para supervisión y mantenimiento.</li>
                     </ul>
                 </div>
             </li>

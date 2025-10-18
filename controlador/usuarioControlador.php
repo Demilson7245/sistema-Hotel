@@ -40,11 +40,9 @@ class ControladorUsuario{
                 if ($ultimoLogin == "ok") {
                     if ($_SESSION["perfil"] === "Administrador") {
                         echo '<script>window.location="inicio";</script>';
-                    } elseif ($_SESSION["perfil"] === "Personal de Venta") {
+                    } elseif ($_SESSION["perfil"] === "Personal de Recepcion") {
                         echo '<script>window.location="inicio2";</script>';
-                    } elseif ($_SESSION["perfil"] === "Encargado de Almacen") {
-                        echo '<script>window.location="inicio3";</script>';
-                    }
+                    } 
                 }
             } else {
                 echo "No se encontró al usuario o la contraseña es incorrecta";
@@ -62,8 +60,6 @@ class ControladorUsuario{
 
     
     static public function ctrRegUsuario(){
-        // $respuesta=ModeloUsuario::mdlInfoUsuarios();
-        // return $respuesta;
 
         require "../modelo/usuarioModelo.php";
         $password=password_hash($_POST["password"], PASSWORD_DEFAULT);
@@ -107,14 +103,12 @@ class ControladorUsuario{
             "estado"=>$_POST["estado"]
         );
         ModeloUsuario::mdlEditUsuario($data);
-        // $respuesta=ModeloUsuario::mdlEditUsuario($data);
-        // echo $respuesta;
+  
     }
     static public function ctrEliUsuario(){
         require "../modelo/usuarioModelo.php";
         $id=$_POST["id"];
 
-      //  ModeloUsuario::mdlEliUsuario($id);
         $respuesta=ModeloUsuario::mdlEliUsuario($id);
         echo $respuesta;
     }
@@ -122,6 +116,5 @@ class ControladorUsuario{
     static public function ctrCantidadUsuarios(){
         $respuesta=ModeloUsuario::mdlCantidadUsuarios();
         return $respuesta;
-        //echo $respuesta;
     }
 }

@@ -32,8 +32,7 @@
             <label for="perfil">Perfil</label>
             <select name="perfil" id="perfil" class="form-control">
                 <option value="Administrador" <?php if($usuario['perfil'] == "Administrador") echo "selected"; ?>>Administrador</option>
-                <option value="Encargado de Almacen" <?php if($usuario['perfil'] == "Encargado de Almacen") echo "selected"; ?>>Encargado de Almacen</option>
-                <option value="Personal de Venta" <?php if($usuario['perfil'] == "Personal de Venta") echo "selected"; ?>>Personal de Venta</option>
+                <option value="Personal de Recepcion" <?php if($usuario['perfil'] == "Personal de Recepcion") echo "selected"; ?>>Personal de Recepcion</option>
             </select>
         </div>
         <div class="form-group">

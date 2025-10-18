@@ -8,9 +8,6 @@
       <li class="nav-item">
         <a class="nav-link" data-widget="pushmenu" href="#" role="button" style="color: white;"><i class="fas fa-bars"></i></a>
       </li>
-      <!-- <li class="nav-item nav-link">
-        <span class="badge badge-danger" id="comunicacionSiat">Desconectado</span>
-      </li> -->
     </ul>
 
     <!-- Right navbar links -->
@@ -36,10 +33,8 @@
       // Redirige según el perfil del usuario
       if ($_SESSION["perfil"] === "Administrador") {
         echo "inicio"; // Ruta para Administrador
-      } elseif ($_SESSION["perfil"] === "Personal de Venta") {
-        echo "inicio2"; // Ruta para Personal de Venta
-      } elseif ($_SESSION["perfil"] === "Encargado de Almacen") {
-        echo "inicio3"; // Ruta para Encargado de Almacén
+      } elseif ($_SESSION["perfil"] === "Personal de Recepcion") {
+        echo "inicio2"; // Ruta para Personal de Recepción
       }
     ?>" 
     class="d-block" id="usuarioLogin" style="color: white;">
@@ -61,10 +56,6 @@
             </a>
             <ul class="nav nav-treeview">
               <li class="nav-item">
-              <a href="VRol" class="nav-link">
-                  <i class="far fa-circle nav-icon"></i>
-                  <p>Rol de usuarios</p>
-                </a>
                 <a href="VUsuario" class="nav-link">
                   <i class="far fa-circle nav-icon"></i>
                   <p>Lista de usuarios</p>
@@ -74,7 +65,34 @@
           </li>
         <?php endif; ?>
 
-        <?php if ($_SESSION["perfil"] === "Administrador" || $_SESSION["perfil"] === "Personal de Venta"): ?>
+
+                <?php if ($_SESSION["perfil"] === "Administrador" || $_SESSION["perfil"] === "Personal de Recepcion" ): ?>
+          <!-- Gestionar Ventas -->
+          <li class="nav-item">
+            <a href="#" class="nav-link" style="color: white;">
+            <i class="nav-icon fas fa-cubes"></i>
+              <p>Gestionar Habitaciones <i class="right fas fa-angle-left"></i></p>
+            </a>
+            <ul class="nav nav-treeview">
+              <li class="nav-item">
+                <a href="VHuespe" class="nav-link" style="color: #FF7043;">
+                  <i class="far fa-circle nav-icon"></i>
+                  <p>Registro Huespe</p>
+                </a>
+              </li>
+            </ul>
+              <ul class="nav nav-treeview">
+              <li class="nav-item">
+                <a href="VHabitaciones" class="nav-link" style="color: #FF7043;">
+                  <i class="far fa-circle nav-icon"></i>
+                  <p>Listar Habitaciones</p>
+                </a>
+              </li>
+            </ul>
+          </li>
+        <?php endif; ?>
+
+        <?php if ($_SESSION["perfil"] === "Administrador" || $_SESSION["perfil"] === "Personal de Recepcion"): ?>
           <!-- Gestionar Ventas -->
           <li class="nav-item">
             <a href="#" class="nav-link" style="color: white;">
@@ -85,62 +103,41 @@
               <li class="nav-item">
                 <a href="#" class="nav-link" style="color: #FF7043;">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>Lista de Ventas</p>
+                  <p>Ventas</p>
                 </a>
               </li>
             </ul>
-          </li>
-        <?php endif; ?>
-
-        <?php if ($_SESSION["perfil"]  === "Personal de Venta" ): ?>
-          <!-- Gestionar Ventas -->
-          <li class="nav-item">
-            <a href="#" class="nav-link" style="color: white;">
-            <i class="nav-icon fas fa-cubes"></i>
-              <p>Inventario <i class="right fas fa-angle-left"></i></p>
-            </a>
             <ul class="nav nav-treeview">
               <li class="nav-item">
                 <a href="#" class="nav-link" style="color: #FF7043;">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>Listar producto</p>
+                  <p>Lista de Ventas y Baño</p>
                 </a>
               </li>
             </ul>
           </li>
         <?php endif; ?>
-  
 
-        <?php if ($_SESSION["perfil"] === "Administrador" || $_SESSION["perfil"] === "Encargado de Almacen" ): ?>
-          <!-- Gestionar Inventario -->
+        <?php if ($_SESSION["perfil"] === "Administrador" || $_SESSION["perfil"] === "Personal de Recepcion" ): ?>
+          <!-- Gestionar Ventas -->
           <li class="nav-item">
             <a href="#" class="nav-link" style="color: white;">
-              <i class="nav-icon fas fa-cubes"></i>
+            <i class="nav-icon fas fa-cubes"></i>
               <p>Gestionar Inventario <i class="right fas fa-angle-left"></i></p>
             </a>
             <ul class="nav nav-treeview">
               <li class="nav-item">
                 <a href="#" class="nav-link" style="color: #FF7043;">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>Lista de Productos</p>
+                  <p>Producto</p>
                 </a>
               </li>
             </ul>
-          </li>
-        <?php endif; ?>
-
-        <?php if ($_SESSION["perfil"]  === "Encargado de Almacen" ): ?>
-          <!-- Gestionar Ventas -->
-          <li class="nav-item">
-            <a href="#" class="nav-link" style="color: white;">
-              <i class="nav-icon fas fa-receipt"></i>
-              <p>Ventas <i class="right fas fa-angle-left"></i></p>
-            </a>
-            <ul class="nav nav-treeview">
+                        <ul class="nav nav-treeview">
               <li class="nav-item">
                 <a href="#" class="nav-link" style="color: #FF7043;">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>Listar ventas</p>
+                  <p>Crear Habitaciones</p>
                 </a>
               </li>
             </ul>
